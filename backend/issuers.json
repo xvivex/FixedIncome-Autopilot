@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Power Finance Corporation",
+    "short": "PFC",
+    "bse_code": "532810",
+    "nse_symbol": "PFC",
+    "keywords": [
+      "Power Finance Corporation",
+      "PFC bond",
+      "PFC NCD",
+      "PFC debenture",
+      "PFC credit rating",
+      "PFC debt"
+    ],
+    "sector": "Government NBFC / Power Sector",
+    "custom_urls": [],
+    "manual_context": "",
+    "active": true
+  }
+]

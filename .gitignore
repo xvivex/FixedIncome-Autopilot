@@ -1,0 +1,7 @@
+*.pyc
+*.log
+*.db
+__pycache__/
+.env
+*.sqlite*
+n8n-data/
